@@ -1,0 +1,5897 @@
+[
+  {
+    "item_id": "ADH-EPOX-001",
+    "category": "adhesives_sealants",
+    "sub_category": "epoxy",
+    "name": "Epoxy Adhesive - 2 Part (per Kg)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Epoxy",
+      "Adhesive",
+      "2",
+      "Part"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ADH-PISO-001",
+    "category": "adhesives_sealants",
+    "sub_category": "pipe_solvents",
+    "name": "PVC Solvent Cement (per Can)",
+    "unit": "can",
+    "pack_size": null,
+    "keywords": [
+      "PVC",
+      "Solvent",
+      "Cement"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ADH-SEAL-001",
+    "category": "adhesives_sealants",
+    "sub_category": "sealants",
+    "name": "Silicone Sealant - General Purpose (per Cartridge)",
+    "unit": "cartridge",
+    "pack_size": null,
+    "keywords": [
+      "Silicone",
+      "Sealant",
+      "General",
+      "Purpose"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ADH-TIAD-001",
+    "category": "adhesives_sealants",
+    "sub_category": "tile_adhesive",
+    "name": "Tile Adhesive/Tile Fix (per 20kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 20.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Tile",
+      "Adhesive",
+      "Fix",
+      "20kg"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ADH-WOGL-001",
+    "category": "adhesives_sealants",
+    "sub_category": "wood_glue",
+    "name": "Wood Glue/Fevicol (per Kg)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Fevicol",
+      "Wood",
+      "Glue"
+    ],
+    "brand": "Fevicol"
+  },
+  {
+    "item_id": "CEM-CRAG-001",
+    "category": "cement",
+    "sub_category": "crush_aggregate",
+    "name": "Crush (Bajri) - 1 Number (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Crush",
+      "Bajri",
+      "1",
+      "Number"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "CEM-CRAG-002",
+    "category": "cement",
+    "sub_category": "crush_aggregate",
+    "name": "Crush (Bajri) - 2 Number (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Crush",
+      "Bajri",
+      "2",
+      "Number"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "CEM-CRAG-003",
+    "category": "cement",
+    "sub_category": "crush_aggregate",
+    "name": "Crush - Margalla (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Crush",
+      "Margalla"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "CEM-CRAG-004",
+    "category": "cement",
+    "sub_category": "crush_aggregate",
+    "name": "Crush - Sargodha (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Crush",
+      "Sargodha"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "CEM-OPCE-001",
+    "category": "cement",
+    "sub_category": "opc_cement",
+    "name": "Cement OPC - Bestway Cement (50kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 50.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Bestway",
+      "Cement",
+      "OPC",
+      "50kg"
+    ],
+    "brand": "Bestway"
+  },
+  {
+    "item_id": "CEM-OPCE-002",
+    "category": "cement",
+    "sub_category": "opc_cement",
+    "name": "Cement OPC - Pakcem (Bestway Pakcem) (50kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 50.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Pakcem",
+      "Cement",
+      "OPC",
+      "Bestway",
+      "50kg"
+    ],
+    "brand": "Pakcem"
+  },
+  {
+    "item_id": "CEM-OPCE-003",
+    "category": "cement",
+    "sub_category": "opc_cement",
+    "name": "Cement OPC - Maple Leaf Cement (50kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 50.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Maple",
+      "Leaf",
+      "Cement",
+      "OPC",
+      "50kg"
+    ],
+    "brand": "Maple Leaf"
+  },
+  {
+    "item_id": "CEM-OPCE-004",
+    "category": "cement",
+    "sub_category": "opc_cement",
+    "name": "Cement OPC - DG Khan Cement (50kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 50.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "DG",
+      "Khan",
+      "Cement",
+      "OPC",
+      "50kg"
+    ],
+    "brand": "DG Khan"
+  },
+  {
+    "item_id": "CEM-OPCE-005",
+    "category": "cement",
+    "sub_category": "opc_cement",
+    "name": "Cement OPC - Fauji Cement (50kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 50.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Fauji",
+      "Cement",
+      "OPC",
+      "50kg"
+    ],
+    "brand": "Fauji"
+  },
+  {
+    "item_id": "CEM-OPCE-006",
+    "category": "cement",
+    "sub_category": "opc_cement",
+    "name": "Cement OPC - Lucky Cement (50kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 50.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Lucky",
+      "Cement",
+      "OPC",
+      "50kg"
+    ],
+    "brand": "Lucky"
+  },
+  {
+    "item_id": "CEM-OPCE-007",
+    "category": "cement",
+    "sub_category": "opc_cement",
+    "name": "Cement OPC - Cherat Cement (50kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 50.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Cherat",
+      "Cement",
+      "OPC",
+      "50kg"
+    ],
+    "brand": "Cherat"
+  },
+  {
+    "item_id": "CEM-OPCE-008",
+    "category": "cement",
+    "sub_category": "opc_cement",
+    "name": "Cement OPC - Pioneer Cement (50kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 50.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Pioneer",
+      "Cement",
+      "OPC",
+      "50kg"
+    ],
+    "brand": "Pioneer"
+  },
+  {
+    "item_id": "CEM-OPCE-009",
+    "category": "cement",
+    "sub_category": "opc_cement",
+    "name": "Cement OPC - Kohat Cement (50kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 50.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Kohat",
+      "Cement",
+      "OPC",
+      "50kg"
+    ],
+    "brand": "Kohat"
+  },
+  {
+    "item_id": "CEM-OPCE-010",
+    "category": "cement",
+    "sub_category": "opc_cement",
+    "name": "Cement OPC - Gharibwal / Paidar Cement (50kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 50.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Gharibwal",
+      "Cement",
+      "OPC",
+      "Paidar",
+      "50kg"
+    ],
+    "brand": "Gharibwal"
+  },
+  {
+    "item_id": "CEM-OPCE-011",
+    "category": "cement",
+    "sub_category": "opc_cement",
+    "name": "Cement OPC - Flying Cement (50kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 50.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Flying",
+      "Cement",
+      "OPC",
+      "50kg"
+    ],
+    "brand": "Flying"
+  },
+  {
+    "item_id": "CEM-OPCE-012",
+    "category": "cement",
+    "sub_category": "opc_cement",
+    "name": "Cement OPC - Falcon Cement (50kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 50.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Falcon",
+      "Cement",
+      "OPC",
+      "50kg"
+    ],
+    "brand": "Falcon"
+  },
+  {
+    "item_id": "CEM-OPCE-013",
+    "category": "cement",
+    "sub_category": "opc_cement",
+    "name": "Cement OPC - Attock Cement (50kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 50.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Attock",
+      "Cement",
+      "OPC",
+      "50kg"
+    ],
+    "brand": "Attock"
+  },
+  {
+    "item_id": "CEM-OPCE-014",
+    "category": "cement",
+    "sub_category": "opc_cement",
+    "name": "Cement OPC - Askari Cement (50kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 50.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Askari",
+      "Cement",
+      "OPC",
+      "50kg"
+    ],
+    "brand": "Askari"
+  },
+  {
+    "item_id": "CEM-REMI-001",
+    "category": "cement",
+    "sub_category": "ready_mix_concrete",
+    "name": "Ready Mix Concrete - 3000 PSI (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Ready",
+      "Mix",
+      "Concrete",
+      "3000",
+      "PSI"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "CEM-REMI-002",
+    "category": "cement",
+    "sub_category": "ready_mix_concrete",
+    "name": "Ready Mix Concrete - 3500 PSI (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Ready",
+      "Mix",
+      "Concrete",
+      "3500",
+      "PSI"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "CEM-REMI-003",
+    "category": "cement",
+    "sub_category": "ready_mix_concrete",
+    "name": "Ready Mix Concrete - 4000 PSI (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Ready",
+      "Mix",
+      "Concrete",
+      "4000",
+      "PSI"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "CEM-SAND-001",
+    "category": "cement",
+    "sub_category": "sand",
+    "name": "Sand - Ravi Sand (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Sand",
+      "Ravi"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "CEM-SAND-002",
+    "category": "cement",
+    "sub_category": "sand",
+    "name": "Sand - Chenab Sand (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Sand",
+      "Chenab"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "CEM-SAND-003",
+    "category": "cement",
+    "sub_category": "sand",
+    "name": "Sand - Lawrencepur Sand (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Sand",
+      "Lawrencepur"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "CEM-SAND-004",
+    "category": "cement",
+    "sub_category": "sand",
+    "name": "Sand - Ghassu Sand (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Sand",
+      "Ghassu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ERT-BACK-001",
+    "category": "earthwork",
+    "sub_category": "backfilling",
+    "name": "Backfilling - Compacted (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Backfilling",
+      "Compacted"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ERT-EXCA-001",
+    "category": "earthwork",
+    "sub_category": "excavation",
+    "name": "Excavation - Ordinary Soil (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Excavation",
+      "Ordinary",
+      "Soil"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ERT-EXCA-002",
+    "category": "earthwork",
+    "sub_category": "excavation",
+    "name": "Excavation - Hard/Rocky Soil (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Excavation",
+      "Hard",
+      "Rocky",
+      "Soil"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ERT-LEDR-001",
+    "category": "earthwork",
+    "sub_category": "leveling_dressing",
+    "name": "Leveling & Dressing (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Leveling",
+      "Dressing"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-BACO-001",
+    "category": "electrical",
+    "sub_category": "bare_conductor",
+    "name": "50mm SC Bare Cond",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "50mm",
+      "SC",
+      "Bare",
+      "Cond"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-BACO-002",
+    "category": "electrical",
+    "sub_category": "bare_conductor",
+    "name": "70mm SC Bare Cond",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "70mm",
+      "SC",
+      "Bare",
+      "Cond"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-BACO-003",
+    "category": "electrical",
+    "sub_category": "bare_conductor",
+    "name": "95mm SC Bare Cond",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "95mm",
+      "SC",
+      "Bare",
+      "Cond"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-BOAC-001",
+    "category": "electrical",
+    "sub_category": "boxes_accessories",
+    "name": "Junction Box - Standard (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Junction",
+      "Standard"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-BOAC-002",
+    "category": "electrical",
+    "sub_category": "boxes_accessories",
+    "name": "Ceiling Rose (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Ceiling",
+      "Rose"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-COPI-001",
+    "category": "electrical",
+    "sub_category": "conduit_pipe",
+    "name": "1/2\" PVC Conduit Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "PVC",
+      "Conduit",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-COPI-002",
+    "category": "electrical",
+    "sub_category": "conduit_pipe",
+    "name": "3/4\" PVC Conduit Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "PVC",
+      "Conduit",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-COPI-003",
+    "category": "electrical",
+    "sub_category": "conduit_pipe",
+    "name": "1\" PVC Conduit Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "PVC",
+      "Conduit",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-EART-001",
+    "category": "electrical",
+    "sub_category": "earthing",
+    "name": "Earthing Rod - 3/4\" x 6ft (Copper Bonded)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Earthing",
+      "Rod",
+      "3/4\"",
+      "x",
+      "6ft",
+      "Copper",
+      "Bonded"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-EART-002",
+    "category": "electrical",
+    "sub_category": "earthing",
+    "name": "GI Earthing Wire 8 SWG (per Meter)",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "GI",
+      "Earthing",
+      "Wire",
+      "8",
+      "SWG"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MCPA-001",
+    "category": "electrical",
+    "sub_category": "mcb_panels",
+    "name": "1 Pole MCB 16A",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1",
+      "Pole",
+      "MCB",
+      "16A"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MCPA-002",
+    "category": "electrical",
+    "sub_category": "mcb_panels",
+    "name": "1 Pole MCB 32A",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1",
+      "Pole",
+      "MCB",
+      "32A"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MCPA-003",
+    "category": "electrical",
+    "sub_category": "mcb_panels",
+    "name": "1 Pole MCB 63A",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1",
+      "Pole",
+      "MCB",
+      "63A"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MCPA-004",
+    "category": "electrical",
+    "sub_category": "mcb_panels",
+    "name": "Distribution Board - 8 Way",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Distribution",
+      "Board",
+      "8",
+      "Way"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-001",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "1.5mm Sq 2/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "1.5mm",
+      "Sq",
+      "2/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-002",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "1.5mm Sq 3/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "1.5mm",
+      "Sq",
+      "3/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-003",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "1.5mm Sq 4/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "1.5mm",
+      "Sq",
+      "4/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-004",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "2.5mm Sq 2/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "2.5mm",
+      "Sq",
+      "2/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-005",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "2.5mm Sq 3/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "2.5mm",
+      "Sq",
+      "3/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-006",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "2.5mm Sq 4/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "2.5mm",
+      "Sq",
+      "4/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-007",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "4mm Sq 2/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "4mm",
+      "Sq",
+      "2/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-008",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "4mm Sq 3/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "4mm",
+      "Sq",
+      "3/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-009",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "4mm Sq 4/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "4mm",
+      "Sq",
+      "4/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-010",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "6mm Sq 2/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "6mm",
+      "Sq",
+      "2/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-011",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "6mm Sq 3/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "6mm",
+      "Sq",
+      "3/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-012",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "6mm Sq 4/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "6mm",
+      "Sq",
+      "4/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-013",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "10mm Sq 2/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "10mm",
+      "Sq",
+      "2/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-014",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "10mm Sq 3/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "10mm",
+      "Sq",
+      "3/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-015",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "10mm Sq 4/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "10mm",
+      "Sq",
+      "4/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-016",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "16mm Sq 2/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "16mm",
+      "Sq",
+      "2/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-017",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "16mm Sq 3/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "16mm",
+      "Sq",
+      "3/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-018",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "16mm Sq 4/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "16mm",
+      "Sq",
+      "4/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-019",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "25mm Sq 2/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "25mm",
+      "Sq",
+      "2/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-020",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "25mm Sq 3/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "25mm",
+      "Sq",
+      "3/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-021",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "25mm Sq 4/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "25mm",
+      "Sq",
+      "4/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-022",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "35mm Sq 2/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "35mm",
+      "Sq",
+      "2/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-023",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "35mm Sq 3/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "35mm",
+      "Sq",
+      "3/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-MUCA-024",
+    "category": "electrical",
+    "sub_category": "multicore_cable",
+    "name": "35mm Sq 4/C PVC/PVC/Cu",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "35mm",
+      "Sq",
+      "4/C",
+      "PVC",
+      "Cu"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-SWSO-001",
+    "category": "electrical",
+    "sub_category": "switches_sockets",
+    "name": "1 Gang Switch",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1",
+      "Gang",
+      "Switch"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-SWSO-002",
+    "category": "electrical",
+    "sub_category": "switches_sockets",
+    "name": "2 Gang Switch",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "2",
+      "Gang",
+      "Switch"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-SWSO-003",
+    "category": "electrical",
+    "sub_category": "switches_sockets",
+    "name": "1 Gang Socket",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1",
+      "Gang",
+      "Socket"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-SWSO-004",
+    "category": "electrical",
+    "sub_category": "switches_sockets",
+    "name": "13A Socket",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "13A",
+      "Socket"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-WIRE-001",
+    "category": "electrical",
+    "sub_category": "wire",
+    "name": "1mm Electric Wire",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "1mm",
+      "Electric",
+      "Wire"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-WIRE-002",
+    "category": "electrical",
+    "sub_category": "wire",
+    "name": "1.5mm Electric Wire",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "1.5mm",
+      "Electric",
+      "Wire"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-WIRE-003",
+    "category": "electrical",
+    "sub_category": "wire",
+    "name": "2.5mm Electric Wire",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "2.5mm",
+      "Electric",
+      "Wire"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-WIRE-004",
+    "category": "electrical",
+    "sub_category": "wire",
+    "name": "4mm Electric Wire",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "4mm",
+      "Electric",
+      "Wire"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-WIRE-005",
+    "category": "electrical",
+    "sub_category": "wire",
+    "name": "6mm Electric Wire",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "6mm",
+      "Electric",
+      "Wire"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-WIRE-006",
+    "category": "electrical",
+    "sub_category": "wire",
+    "name": "10mm Electric Wire",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "10mm",
+      "Electric",
+      "Wire"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-WIRE-007",
+    "category": "electrical",
+    "sub_category": "wire",
+    "name": "16mm Electric Wire",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "16mm",
+      "Electric",
+      "Wire"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-WIRE-008",
+    "category": "electrical",
+    "sub_category": "wire",
+    "name": "25mm Electric Wire",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "25mm",
+      "Electric",
+      "Wire"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-WIRE-009",
+    "category": "electrical",
+    "sub_category": "wire",
+    "name": "35mm Electric Wire",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "35mm",
+      "Electric",
+      "Wire"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-WIRE-010",
+    "category": "electrical",
+    "sub_category": "wire",
+    "name": "50mm Electric Wire",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "50mm",
+      "Electric",
+      "Wire"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-WIRE-011",
+    "category": "electrical",
+    "sub_category": "wire",
+    "name": "70mm Electric Wire",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "70mm",
+      "Electric",
+      "Wire"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ELC-WIRE-012",
+    "category": "electrical",
+    "sub_category": "wire",
+    "name": "95mm Electric Wire",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "95mm",
+      "Electric",
+      "Wire"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-BIWI-001",
+    "category": "fasteners_hardware",
+    "sub_category": "binding_wire",
+    "name": "GI Binding Wire 18 Gauge (per Kg)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "GI",
+      "Binding",
+      "Wire",
+      "18",
+      "Gauge"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-BIWI-002",
+    "category": "fasteners_hardware",
+    "sub_category": "binding_wire",
+    "name": "GI Binding Wire 20 Gauge (per Kg)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "GI",
+      "Binding",
+      "Wire",
+      "20",
+      "Gauge"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-CLAM-001",
+    "category": "fasteners_hardware",
+    "sub_category": "clamps",
+    "name": "U-Clamp/Saddle Clamp - Assorted (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "U-Clamp",
+      "Saddle",
+      "Clamp",
+      "Assorted"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NAIL-001",
+    "category": "fasteners_hardware",
+    "sub_category": "nails",
+    "name": "Wire Nails 1\" (per Kg)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Wire",
+      "Nails",
+      "1\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NAIL-002",
+    "category": "fasteners_hardware",
+    "sub_category": "nails",
+    "name": "Wire Nails 1.5\" (per Kg)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Wire",
+      "Nails",
+      "1.5\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NAIL-003",
+    "category": "fasteners_hardware",
+    "sub_category": "nails",
+    "name": "Wire Nails 2\" (per Kg)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Wire",
+      "Nails",
+      "2\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NAIL-004",
+    "category": "fasteners_hardware",
+    "sub_category": "nails",
+    "name": "Wire Nails 2.5\" (per Kg)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Wire",
+      "Nails",
+      "2.5\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NAIL-005",
+    "category": "fasteners_hardware",
+    "sub_category": "nails",
+    "name": "Wire Nails 3\" (per Kg)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Wire",
+      "Nails",
+      "3\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NAIL-006",
+    "category": "fasteners_hardware",
+    "sub_category": "nails",
+    "name": "Wire Nails 4\" (per Kg)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Wire",
+      "Nails",
+      "4\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NAIL-007",
+    "category": "fasteners_hardware",
+    "sub_category": "nails",
+    "name": "Concrete Nails 2\" (per Kg)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Concrete",
+      "Nails",
+      "2\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NAIL-008",
+    "category": "fasteners_hardware",
+    "sub_category": "nails",
+    "name": "Concrete Nails 3\" (per Kg)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Concrete",
+      "Nails",
+      "3\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NUBO-001",
+    "category": "fasteners_hardware",
+    "sub_category": "nut_bolts",
+    "name": "Nut Bolt M6 (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Nut",
+      "Bolt",
+      "M6"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NUBO-002",
+    "category": "fasteners_hardware",
+    "sub_category": "nut_bolts",
+    "name": "Nut Bolt M8 (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Nut",
+      "Bolt",
+      "M8"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NUBO-003",
+    "category": "fasteners_hardware",
+    "sub_category": "nut_bolts",
+    "name": "Nut Bolt M10 (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Nut",
+      "Bolt",
+      "M10"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NUBO-004",
+    "category": "fasteners_hardware",
+    "sub_category": "nut_bolts",
+    "name": "Nut Bolt M12 (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Nut",
+      "Bolt",
+      "M12"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NUBO-005",
+    "category": "fasteners_hardware",
+    "sub_category": "nut_bolts",
+    "name": "Nut Bolt M16 (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Nut",
+      "Bolt",
+      "M16"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NUBO-006",
+    "category": "fasteners_hardware",
+    "sub_category": "nut_bolts",
+    "name": "Nut Bolt M20 (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Nut",
+      "Bolt",
+      "M20"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-NUBO-007",
+    "category": "fasteners_hardware",
+    "sub_category": "nut_bolts",
+    "name": "Flat Washers - Assorted (per 100 Pcs)",
+    "unit": "100_pcs",
+    "pack_size": null,
+    "keywords": [
+      "Flat",
+      "Washers",
+      "Assorted"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-SCRE-001",
+    "category": "fasteners_hardware",
+    "sub_category": "screws",
+    "name": "Wood Screws 1\" (per 100 Pcs)",
+    "unit": "100_pcs",
+    "pack_size": null,
+    "keywords": [
+      "Wood",
+      "Screws",
+      "1\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-SCRE-002",
+    "category": "fasteners_hardware",
+    "sub_category": "screws",
+    "name": "Self-Tapping Screws 1\" (per 100 Pcs)",
+    "unit": "100_pcs",
+    "pack_size": null,
+    "keywords": [
+      "Self-Tapping",
+      "Screws",
+      "1\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-SCRE-003",
+    "category": "fasteners_hardware",
+    "sub_category": "screws",
+    "name": "Wood Screws 1.5\" (per 100 Pcs)",
+    "unit": "100_pcs",
+    "pack_size": null,
+    "keywords": [
+      "Wood",
+      "Screws",
+      "1.5\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-SCRE-004",
+    "category": "fasteners_hardware",
+    "sub_category": "screws",
+    "name": "Self-Tapping Screws 1.5\" (per 100 Pcs)",
+    "unit": "100_pcs",
+    "pack_size": null,
+    "keywords": [
+      "Self-Tapping",
+      "Screws",
+      "1.5\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-SCRE-005",
+    "category": "fasteners_hardware",
+    "sub_category": "screws",
+    "name": "Wood Screws 2\" (per 100 Pcs)",
+    "unit": "100_pcs",
+    "pack_size": null,
+    "keywords": [
+      "Wood",
+      "Screws",
+      "2\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-SCRE-006",
+    "category": "fasteners_hardware",
+    "sub_category": "screws",
+    "name": "Self-Tapping Screws 2\" (per 100 Pcs)",
+    "unit": "100_pcs",
+    "pack_size": null,
+    "keywords": [
+      "Self-Tapping",
+      "Screws",
+      "2\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-SCRE-007",
+    "category": "fasteners_hardware",
+    "sub_category": "screws",
+    "name": "Wood Screws 3\" (per 100 Pcs)",
+    "unit": "100_pcs",
+    "pack_size": null,
+    "keywords": [
+      "Wood",
+      "Screws",
+      "3\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-SCRE-008",
+    "category": "fasteners_hardware",
+    "sub_category": "screws",
+    "name": "Self-Tapping Screws 3\" (per 100 Pcs)",
+    "unit": "100_pcs",
+    "pack_size": null,
+    "keywords": [
+      "Self-Tapping",
+      "Screws",
+      "3\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-STAP-001",
+    "category": "fasteners_hardware",
+    "sub_category": "staples",
+    "name": "Staple Pins - Standard (per Box)",
+    "unit": "box",
+    "pack_size": null,
+    "keywords": [
+      "Staple",
+      "Pins",
+      "Standard"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-WIME-001",
+    "category": "fasteners_hardware",
+    "sub_category": "wire_mesh",
+    "name": "GI Chicken Mesh (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "GI",
+      "Chicken",
+      "Mesh"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FST-WIME-002",
+    "category": "fasteners_hardware",
+    "sub_category": "wire_mesh",
+    "name": "GI Weld Mesh (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "GI",
+      "Weld",
+      "Mesh"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-DOOR-001",
+    "category": "finishing_carpentry",
+    "sub_category": "doors",
+    "name": "Wooden Door - Diyar (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Wooden",
+      "Door",
+      "Diyar"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-DOOR-002",
+    "category": "finishing_carpentry",
+    "sub_category": "doors",
+    "name": "Door - Fiber (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Door",
+      "Fiber"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-DOOR-003",
+    "category": "finishing_carpentry",
+    "sub_category": "doors",
+    "name": "Door - Steel/Iron (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Door",
+      "Steel",
+      "Iron"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-001",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Clear/Transparent Glass 3mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Clear",
+      "Transparent",
+      "3mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-002",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Clear/Transparent Glass 3.5mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Clear",
+      "Transparent",
+      "3.5mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-003",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Clear/Transparent Glass 4mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Clear",
+      "Transparent",
+      "4mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-004",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Clear/Transparent Glass 5mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Clear",
+      "Transparent",
+      "5mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-005",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Clear/Transparent Glass 6mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Clear",
+      "Transparent",
+      "6mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-006",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Clear/Transparent Glass 8mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Clear",
+      "Transparent",
+      "8mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-007",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Clear/Transparent Glass 10mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Clear",
+      "Transparent",
+      "10mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-008",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Clear/Transparent Glass 12mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Clear",
+      "Transparent",
+      "12mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-009",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Green Glass 5mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Green",
+      "5mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-010",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Green Reflective 5mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Green",
+      "Reflective",
+      "5mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-011",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Green Reflective 8mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Green",
+      "Reflective",
+      "8mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-012",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Brown 5mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Brown",
+      "5mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-013",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Brown 8mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Brown",
+      "8mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-014",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Brown 12mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Brown",
+      "12mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-015",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Brown Reflective 5mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Brown",
+      "Reflective",
+      "5mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-016",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Blue Glass 5mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Blue",
+      "5mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-017",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - Blue Reflective 5mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "Blue",
+      "Reflective",
+      "5mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-018",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - WC Green Brown 5mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "WC",
+      "Green",
+      "Brown",
+      "5mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-019",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - WC Blue 5mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "WC",
+      "Blue",
+      "5mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-020",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - CC Green Brown 5mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "CC",
+      "Green",
+      "Brown",
+      "5mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-GLAS-021",
+    "category": "finishing_carpentry",
+    "sub_category": "glass",
+    "name": "Glass - CC Blue 5mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Glass",
+      "CC",
+      "Blue",
+      "5mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-HAND-001",
+    "category": "finishing_carpentry",
+    "sub_category": "handles",
+    "name": "Door Handle - Standard (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Door",
+      "Handle",
+      "Standard"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-HING-001",
+    "category": "finishing_carpentry",
+    "sub_category": "hinges",
+    "name": "Door Hinge - 4\" (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Door",
+      "Hinge",
+      "4\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-LOCK-001",
+    "category": "finishing_carpentry",
+    "sub_category": "locks",
+    "name": "Door Lock - Mortise (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Door",
+      "Lock",
+      "Mortise"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-LOCK-002",
+    "category": "finishing_carpentry",
+    "sub_category": "locks",
+    "name": "Door Lock - Cylindrical (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Door",
+      "Lock",
+      "Cylindrical"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-001",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Burma Teak Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Burma",
+      "Teak",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-002",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Yellow Pine Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Yellow",
+      "Pine",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-003",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Teak Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Teak",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-004",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Mahogany Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Mahogany",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-005",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Shisham Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Shisham",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-006",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Kikar Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Kikar",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-007",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Oak Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Oak",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-008",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Ash Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Ash",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-009",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Diyar Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Diyar",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-010",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Kail Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Kail",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-011",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Tali Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Tali",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-012",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Partal Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Partal",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-013",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Sagwan Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Sagwan",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-014",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Oud Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Oud",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-015",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Walnut Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Walnut",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-RATI-016",
+    "category": "finishing_carpentry",
+    "sub_category": "raw_timber",
+    "name": "Deodar Wood (per Cft)",
+    "unit": "cft",
+    "pack_size": null,
+    "keywords": [
+      "Deodar",
+      "Wood"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-WIND-001",
+    "category": "finishing_carpentry",
+    "sub_category": "windows",
+    "name": "Aluminum Window (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Aluminum",
+      "Window"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNC-WIND-002",
+    "category": "finishing_carpentry",
+    "sub_category": "windows",
+    "name": "UPVC Window (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "UPVC",
+      "Window"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNS-MAGR-001",
+    "category": "finishing_surfaces",
+    "sub_category": "marble_granite",
+    "name": "Marble - Ziarat White (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Marble",
+      "Ziarat",
+      "White"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNS-MAGR-002",
+    "category": "finishing_surfaces",
+    "sub_category": "marble_granite",
+    "name": "Marble - Black & Gold (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Marble",
+      "Black",
+      "Gold"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNS-MAGR-003",
+    "category": "finishing_surfaces",
+    "sub_category": "marble_granite",
+    "name": "Granite - Black Galaxy (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Granite",
+      "Black",
+      "Galaxy"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNS-MAGR-004",
+    "category": "finishing_surfaces",
+    "sub_category": "marble_granite",
+    "name": "Granite - Jet Black (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Granite",
+      "Jet",
+      "Black"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNS-PAIN-001",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Brighto Paints Interior Emulsion (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Brighto",
+      "Paint",
+      "Paints",
+      "Interior",
+      "Emulsion"
+    ],
+    "brand": "Brighto"
+  },
+  {
+    "item_id": "FNS-PAIN-002",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Brighto Paints Enamel (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Brighto",
+      "Paint",
+      "Paints",
+      "Enamel"
+    ],
+    "brand": "Brighto"
+  },
+  {
+    "item_id": "FNS-PAIN-003",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Brighto Paints Weather Shield (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Brighto",
+      "Paint",
+      "Paints",
+      "Weather",
+      "Shield"
+    ],
+    "brand": "Brighto"
+  },
+  {
+    "item_id": "FNS-PAIN-004",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Brighto Paints Distemper (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Brighto",
+      "Paint",
+      "Paints",
+      "Distemper"
+    ],
+    "brand": "Brighto"
+  },
+  {
+    "item_id": "FNS-PAIN-005",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Berger Paints Interior Emulsion (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Berger",
+      "Paint",
+      "Paints",
+      "Interior",
+      "Emulsion"
+    ],
+    "brand": "Berger"
+  },
+  {
+    "item_id": "FNS-PAIN-006",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Berger Paints Enamel (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Berger",
+      "Paint",
+      "Paints",
+      "Enamel"
+    ],
+    "brand": "Berger"
+  },
+  {
+    "item_id": "FNS-PAIN-007",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Berger Paints Weather Shield (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Berger",
+      "Paint",
+      "Paints",
+      "Weather",
+      "Shield"
+    ],
+    "brand": "Berger"
+  },
+  {
+    "item_id": "FNS-PAIN-008",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Berger Paints Distemper (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Berger",
+      "Paint",
+      "Paints",
+      "Distemper"
+    ],
+    "brand": "Berger"
+  },
+  {
+    "item_id": "FNS-PAIN-009",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Dulux Paints Interior Emulsion (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Dulux",
+      "Paint",
+      "Paints",
+      "Interior",
+      "Emulsion"
+    ],
+    "brand": "Dulux"
+  },
+  {
+    "item_id": "FNS-PAIN-010",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Dulux Paints Enamel (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Dulux",
+      "Paint",
+      "Paints",
+      "Enamel"
+    ],
+    "brand": "Dulux"
+  },
+  {
+    "item_id": "FNS-PAIN-011",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Dulux Paints Weather Shield (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Dulux",
+      "Paint",
+      "Paints",
+      "Weather",
+      "Shield"
+    ],
+    "brand": "Dulux"
+  },
+  {
+    "item_id": "FNS-PAIN-012",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Dulux Paints Distemper (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Dulux",
+      "Paint",
+      "Paints",
+      "Distemper"
+    ],
+    "brand": "Dulux"
+  },
+  {
+    "item_id": "FNS-PAIN-013",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Diamond Paints Interior Emulsion (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Diamond",
+      "Paint",
+      "Paints",
+      "Interior",
+      "Emulsion"
+    ],
+    "brand": "Diamond"
+  },
+  {
+    "item_id": "FNS-PAIN-014",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Diamond Paints Enamel (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Diamond",
+      "Paint",
+      "Paints",
+      "Enamel"
+    ],
+    "brand": "Diamond"
+  },
+  {
+    "item_id": "FNS-PAIN-015",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Diamond Paints Weather Shield (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Diamond",
+      "Paint",
+      "Paints",
+      "Weather",
+      "Shield"
+    ],
+    "brand": "Diamond"
+  },
+  {
+    "item_id": "FNS-PAIN-016",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Diamond Paints Distemper (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Diamond",
+      "Paint",
+      "Paints",
+      "Distemper"
+    ],
+    "brand": "Diamond"
+  },
+  {
+    "item_id": "FNS-PAIN-017",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Master Paints Interior Emulsion (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Master",
+      "Paint",
+      "Paints",
+      "Interior",
+      "Emulsion"
+    ],
+    "brand": "Master"
+  },
+  {
+    "item_id": "FNS-PAIN-018",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Master Paints Enamel (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Master",
+      "Paint",
+      "Paints",
+      "Enamel"
+    ],
+    "brand": "Master"
+  },
+  {
+    "item_id": "FNS-PAIN-019",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Master Paints Weather Shield (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Master",
+      "Paint",
+      "Paints",
+      "Weather",
+      "Shield"
+    ],
+    "brand": "Master"
+  },
+  {
+    "item_id": "FNS-PAIN-020",
+    "category": "finishing_surfaces",
+    "sub_category": "paint",
+    "name": "Paint - Master Paints Distemper (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Master",
+      "Paint",
+      "Paints",
+      "Distemper"
+    ],
+    "brand": "Master"
+  },
+  {
+    "item_id": "FNS-PRIM-001",
+    "category": "finishing_surfaces",
+    "sub_category": "primer",
+    "name": "Primer - ICI (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "ICI",
+      "Primer"
+    ],
+    "brand": "ICI"
+  },
+  {
+    "item_id": "FNS-PRIM-002",
+    "category": "finishing_surfaces",
+    "sub_category": "primer",
+    "name": "Primer - Berger (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Berger",
+      "Primer"
+    ],
+    "brand": "Berger"
+  },
+  {
+    "item_id": "FNS-PRIM-003",
+    "category": "finishing_surfaces",
+    "sub_category": "primer",
+    "name": "Primer - Brighto (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Brighto",
+      "Primer"
+    ],
+    "brand": "Brighto"
+  },
+  {
+    "item_id": "FNS-PUTT-001",
+    "category": "finishing_surfaces",
+    "sub_category": "putty",
+    "name": "Wall Putty - ICI (per 20kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 20.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "ICI",
+      "Wall",
+      "Putty",
+      "20kg"
+    ],
+    "brand": "ICI"
+  },
+  {
+    "item_id": "FNS-PUTT-002",
+    "category": "finishing_surfaces",
+    "sub_category": "putty",
+    "name": "Wall Putty - Berger (per 20kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 20.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Berger",
+      "Wall",
+      "Putty",
+      "20kg"
+    ],
+    "brand": "Berger"
+  },
+  {
+    "item_id": "FNS-PUTT-003",
+    "category": "finishing_surfaces",
+    "sub_category": "putty",
+    "name": "Wall Putty - Brighto (per 20kg Bag)",
+    "unit": "bag",
+    "pack_size": {
+      "value": 20.0,
+      "unit": "kg"
+    },
+    "keywords": [
+      "Brighto",
+      "Wall",
+      "Putty",
+      "20kg"
+    ],
+    "brand": "Brighto"
+  },
+  {
+    "item_id": "FNS-TILE-001",
+    "category": "finishing_surfaces",
+    "sub_category": "tiles",
+    "name": "Ceramic Floor Tiles 24x24 & 16x16 (per sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Ceramic",
+      "Floor",
+      "Tiles",
+      "24x24",
+      "16x16"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNS-TILE-002",
+    "category": "finishing_surfaces",
+    "sub_category": "tiles",
+    "name": "Porcelain Floor Tiles 24x24 & 60x60 (per sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Porcelain",
+      "Floor",
+      "Tiles",
+      "24x24",
+      "60x60"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNS-TILE-003",
+    "category": "finishing_surfaces",
+    "sub_category": "tiles",
+    "name": "Bathroom Wall Tiles 12x24 (per sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Bathroom",
+      "Wall",
+      "Tiles",
+      "12x24"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNS-TILE-004",
+    "category": "finishing_surfaces",
+    "sub_category": "tiles",
+    "name": "Kitchen Wall Tiles 12x18 & 12x24 (per sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Kitchen",
+      "Wall",
+      "Tiles",
+      "12x18",
+      "12x24"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNS-TILE-005",
+    "category": "finishing_surfaces",
+    "sub_category": "tiles",
+    "name": "Wooden Texture Tiles 24x24 & 6x36 (per sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Wooden",
+      "Texture",
+      "Tiles",
+      "24x24",
+      "6x36"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNS-TILE-006",
+    "category": "finishing_surfaces",
+    "sub_category": "tiles",
+    "name": "China Floor Tiles 24x24 (per sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "China",
+      "Floor",
+      "Tiles",
+      "24x24"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNS-TILE-007",
+    "category": "finishing_surfaces",
+    "sub_category": "tiles",
+    "name": "Granite Look Tiles (per sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Granite",
+      "Look",
+      "Tiles"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNS-TILE-008",
+    "category": "finishing_surfaces",
+    "sub_category": "tiles",
+    "name": "Marble Look Tiles (per sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Marble",
+      "Look",
+      "Tiles"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNS-TILE-009",
+    "category": "finishing_surfaces",
+    "sub_category": "tiles",
+    "name": "Mosaic & Decorative Tiles (per sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Mosaic",
+      "Decorative",
+      "Tiles"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "FNS-TILE-010",
+    "category": "finishing_surfaces",
+    "sub_category": "tiles",
+    "name": "Tuff Tiles (Outdoor) (per sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Tuff",
+      "Tiles",
+      "Outdoor"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "MSN-BRIC-001",
+    "category": "masonry",
+    "sub_category": "bricks",
+    "name": "Bricks - A-Class (Awwal / First Class) (per 1000)",
+    "unit": "1000_bricks",
+    "pack_size": null,
+    "keywords": [
+      "Bricks",
+      "A-Class",
+      "Awwal",
+      "First",
+      "Class"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "MSN-BRIC-002",
+    "category": "masonry",
+    "sub_category": "bricks",
+    "name": "Bricks - A+ Grade / Machine-Made (per 1000)",
+    "unit": "1000_bricks",
+    "pack_size": null,
+    "keywords": [
+      "Bricks",
+      "A",
+      "Grade",
+      "Machine-Made"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "MSN-BRIC-003",
+    "category": "masonry",
+    "sub_category": "bricks",
+    "name": "Bricks - Standard Red Clay (per 1000)",
+    "unit": "1000_bricks",
+    "pack_size": null,
+    "keywords": [
+      "Bricks",
+      "Standard",
+      "Red",
+      "Clay"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "MSN-BRIC-004",
+    "category": "masonry",
+    "sub_category": "bricks",
+    "name": "Bricks - B-Class (Doem / Second Class) (per 1000)",
+    "unit": "1000_bricks",
+    "pack_size": null,
+    "keywords": [
+      "Bricks",
+      "B-Class",
+      "Doem",
+      "Second",
+      "Class"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "MSN-BRIC-005",
+    "category": "masonry",
+    "sub_category": "bricks",
+    "name": "Bricks - C-Class / Khangar (per 1000)",
+    "unit": "1000_bricks",
+    "pack_size": null,
+    "keywords": [
+      "Bricks",
+      "C-Class",
+      "Khangar"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "MSN-BRIC-006",
+    "category": "masonry",
+    "sub_category": "bricks",
+    "name": "Bricks - Machine-Made / Kiln-Made (per 1000)",
+    "unit": "1000_bricks",
+    "pack_size": null,
+    "keywords": [
+      "Bricks",
+      "Machine-Made",
+      "Kiln-Made"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "MSN-BRIC-007",
+    "category": "masonry",
+    "sub_category": "bricks",
+    "name": "Bricks - Fly Ash Bricks (Eco-Friendly) (per 1000)",
+    "unit": "1000_bricks",
+    "pack_size": null,
+    "keywords": [
+      "Bricks",
+      "Fly",
+      "Ash",
+      "Eco-Friendly"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "MSN-BRIC-008",
+    "category": "masonry",
+    "sub_category": "bricks",
+    "name": "Bricks - Fire / Refractory Bricks (per 1000)",
+    "unit": "1000_bricks",
+    "pack_size": null,
+    "keywords": [
+      "Bricks",
+      "Fire",
+      "Refractory"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "MSN-COBL-001",
+    "category": "masonry",
+    "sub_category": "concrete_blocks",
+    "name": "Concrete Block - 4 inch (Solid)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Concrete",
+      "Block",
+      "4",
+      "inch",
+      "Solid"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "MSN-COBL-002",
+    "category": "masonry",
+    "sub_category": "concrete_blocks",
+    "name": "Concrete Block - 6 inch (Solid)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Concrete",
+      "Block",
+      "6",
+      "inch",
+      "Solid"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "MSN-COBL-003",
+    "category": "masonry",
+    "sub_category": "concrete_blocks",
+    "name": "Concrete Block - 8 inch (Solid)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Concrete",
+      "Block",
+      "8",
+      "inch",
+      "Solid"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "MSN-COBL-004",
+    "category": "masonry",
+    "sub_category": "concrete_blocks",
+    "name": "Concrete Blocks (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Concrete",
+      "Blocks"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "MSN-COBL-005",
+    "category": "masonry",
+    "sub_category": "concrete_blocks",
+    "name": "Hollow Blocks (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Hollow",
+      "Blocks"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-001",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "1/2\" GI Elbow",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "GI",
+      "Elbow"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-002",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "1/2\" GI Tee",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "GI",
+      "Tee"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-003",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "1/2\" GI Union",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "GI",
+      "Union"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-004",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "1/2\" GI Reducer",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "GI",
+      "Reducer"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-005",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "1/2\" GI Socket/Coupling",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "GI",
+      "Socket",
+      "Coupling"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-006",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "1/2\" GI Cap/Plug",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "GI",
+      "Cap",
+      "Plug"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-007",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "3/4\" GI Elbow",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "GI",
+      "Elbow"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-008",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "3/4\" GI Tee",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "GI",
+      "Tee"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-009",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "3/4\" GI Union",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "GI",
+      "Union"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-010",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "3/4\" GI Reducer",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "GI",
+      "Reducer"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-011",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "3/4\" GI Socket/Coupling",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "GI",
+      "Socket",
+      "Coupling"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-012",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "3/4\" GI Cap/Plug",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "GI",
+      "Cap",
+      "Plug"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-013",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "1\" GI Elbow",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "GI",
+      "Elbow"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-014",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "1\" GI Tee",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "GI",
+      "Tee"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-015",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "1\" GI Union",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "GI",
+      "Union"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-016",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "1\" GI Reducer",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "GI",
+      "Reducer"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-017",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "1\" GI Socket/Coupling",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "GI",
+      "Socket",
+      "Coupling"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIFI-018",
+    "category": "plumbing",
+    "sub_category": "gi_fittings",
+    "name": "1\" GI Cap/Plug",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "GI",
+      "Cap",
+      "Plug"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIPI-001",
+    "category": "plumbing",
+    "sub_category": "gi_pipe",
+    "name": "1/2\" Dia GI Pipes",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "Dia",
+      "GI",
+      "Pipes"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIPI-002",
+    "category": "plumbing",
+    "sub_category": "gi_pipe",
+    "name": "3/4\" Dia GI Pipes",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "Dia",
+      "GI",
+      "Pipes"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIPI-003",
+    "category": "plumbing",
+    "sub_category": "gi_pipe",
+    "name": "1\" Dia GI Pipes",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "Dia",
+      "GI",
+      "Pipes"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIPI-004",
+    "category": "plumbing",
+    "sub_category": "gi_pipe",
+    "name": "1.25\" Dia GI Pipes",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "1.25\"",
+      "Dia",
+      "GI",
+      "Pipes"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIPI-005",
+    "category": "plumbing",
+    "sub_category": "gi_pipe",
+    "name": "1.5\" Dia GI Pipes",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "1.5\"",
+      "Dia",
+      "GI",
+      "Pipes"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIPI-006",
+    "category": "plumbing",
+    "sub_category": "gi_pipe",
+    "name": "2\" Dia GI Pipes",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "2\"",
+      "Dia",
+      "GI",
+      "Pipes"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIPI-007",
+    "category": "plumbing",
+    "sub_category": "gi_pipe",
+    "name": "2.5\" Dia GI Pipes",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "2.5\"",
+      "Dia",
+      "GI",
+      "Pipes"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIPI-008",
+    "category": "plumbing",
+    "sub_category": "gi_pipe",
+    "name": "3\" Dia GI Pipes",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "3\"",
+      "Dia",
+      "GI",
+      "Pipes"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIPI-009",
+    "category": "plumbing",
+    "sub_category": "gi_pipe",
+    "name": "4\" Dia GI Pipes",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "4\"",
+      "Dia",
+      "GI",
+      "Pipes"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-GIPI-010",
+    "category": "plumbing",
+    "sub_category": "gi_pipe",
+    "name": "6\" Dia GI Pipes",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "6\"",
+      "Dia",
+      "GI",
+      "Pipes"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-MSPI-001",
+    "category": "plumbing",
+    "sub_category": "ms_pipe",
+    "name": "1/2\" Dia MS Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "Dia",
+      "MS",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-MSPI-002",
+    "category": "plumbing",
+    "sub_category": "ms_pipe",
+    "name": "3/4\" Dia MS Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "Dia",
+      "MS",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-MSPI-003",
+    "category": "plumbing",
+    "sub_category": "ms_pipe",
+    "name": "1\" Dia MS Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "Dia",
+      "MS",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-MSPI-004",
+    "category": "plumbing",
+    "sub_category": "ms_pipe",
+    "name": "1.25\" Dia MS Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "1.25\"",
+      "Dia",
+      "MS",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-MSPI-005",
+    "category": "plumbing",
+    "sub_category": "ms_pipe",
+    "name": "1.5\" Dia MS Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "1.5\"",
+      "Dia",
+      "MS",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-MSPI-006",
+    "category": "plumbing",
+    "sub_category": "ms_pipe",
+    "name": "2\" Dia MS Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "2\"",
+      "Dia",
+      "MS",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-MSPI-007",
+    "category": "plumbing",
+    "sub_category": "ms_pipe",
+    "name": "2.5\" Dia MS Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "2.5\"",
+      "Dia",
+      "MS",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-MSPI-008",
+    "category": "plumbing",
+    "sub_category": "ms_pipe",
+    "name": "3\" Dia MS Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "3\"",
+      "Dia",
+      "MS",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-MSPI-009",
+    "category": "plumbing",
+    "sub_category": "ms_pipe",
+    "name": "4\" Dia MS Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "4\"",
+      "Dia",
+      "MS",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-MSPI-010",
+    "category": "plumbing",
+    "sub_category": "ms_pipe",
+    "name": "6\" Dia MS Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "6\"",
+      "Dia",
+      "MS",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-001",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "20mm Dia PPRC Pipe PN-16",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "20mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-16"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-002",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "20mm Dia PPRC Pipe PN-20",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "20mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-20"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-003",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "20mm Dia PPRC Pipe PN-25",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "20mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-25"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-004",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "25mm Dia PPRC Pipe PN-16",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "25mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-16"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-005",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "25mm Dia PPRC Pipe PN-20",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "25mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-20"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-006",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "25mm Dia PPRC Pipe PN-25",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "25mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-25"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-007",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "32mm Dia PPRC Pipe PN-16",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "32mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-16"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-008",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "32mm Dia PPRC Pipe PN-20",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "32mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-20"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-009",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "32mm Dia PPRC Pipe PN-25",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "32mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-25"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-010",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "40mm Dia PPRC Pipe PN-16",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "40mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-16"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-011",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "40mm Dia PPRC Pipe PN-20",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "40mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-20"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-012",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "40mm Dia PPRC Pipe PN-25",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "40mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-25"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-013",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "50mm Dia PPRC Pipe PN-16",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "50mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-16"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-014",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "50mm Dia PPRC Pipe PN-20",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "50mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-20"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-015",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "50mm Dia PPRC Pipe PN-25",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "50mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-25"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-016",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "63mm Dia PPRC Pipe PN-16",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "63mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-16"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-017",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "63mm Dia PPRC Pipe PN-20",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "63mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-20"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-018",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "63mm Dia PPRC Pipe PN-25",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "63mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-25"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-019",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "75mm Dia PPRC Pipe PN-16",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "75mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-16"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-020",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "75mm Dia PPRC Pipe PN-20",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "75mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-20"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-021",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "75mm Dia PPRC Pipe PN-25",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "75mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-25"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-022",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "90mm Dia PPRC Pipe PN-16",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "90mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-16"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-023",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "90mm Dia PPRC Pipe PN-20",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "90mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-20"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-024",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "90mm Dia PPRC Pipe PN-25",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "90mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-25"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-025",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "110mm Dia PPRC Pipe PN-16",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "110mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-16"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-026",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "110mm Dia PPRC Pipe PN-20",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "110mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-20"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PPPI-027",
+    "category": "plumbing",
+    "sub_category": "pprc_pipe",
+    "name": "110mm Dia PPRC Pipe PN-25",
+    "unit": "meter",
+    "pack_size": null,
+    "keywords": [
+      "110mm",
+      "Dia",
+      "PPRC",
+      "Pipe",
+      "PN-25"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVFI-001",
+    "category": "plumbing",
+    "sub_category": "pvc_fittings",
+    "name": "1/2\" PVC Elbow",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "PVC",
+      "Elbow"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVFI-002",
+    "category": "plumbing",
+    "sub_category": "pvc_fittings",
+    "name": "1/2\" PVC Tee",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "PVC",
+      "Tee"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVFI-003",
+    "category": "plumbing",
+    "sub_category": "pvc_fittings",
+    "name": "1/2\" PVC Coupling",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "PVC",
+      "Coupling"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVFI-004",
+    "category": "plumbing",
+    "sub_category": "pvc_fittings",
+    "name": "3/4\" PVC Elbow",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "PVC",
+      "Elbow"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVFI-005",
+    "category": "plumbing",
+    "sub_category": "pvc_fittings",
+    "name": "3/4\" PVC Tee",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "PVC",
+      "Tee"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVFI-006",
+    "category": "plumbing",
+    "sub_category": "pvc_fittings",
+    "name": "3/4\" PVC Coupling",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "PVC",
+      "Coupling"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVFI-007",
+    "category": "plumbing",
+    "sub_category": "pvc_fittings",
+    "name": "1\" PVC Elbow",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "PVC",
+      "Elbow"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVFI-008",
+    "category": "plumbing",
+    "sub_category": "pvc_fittings",
+    "name": "1\" PVC Tee",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "PVC",
+      "Tee"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVFI-009",
+    "category": "plumbing",
+    "sub_category": "pvc_fittings",
+    "name": "1\" PVC Coupling",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "PVC",
+      "Coupling"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVPI-001",
+    "category": "plumbing",
+    "sub_category": "pvc_pipe",
+    "name": "1/2\" Dia PVC Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "Dia",
+      "PVC",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVPI-002",
+    "category": "plumbing",
+    "sub_category": "pvc_pipe",
+    "name": "3/4\" Dia PVC Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "Dia",
+      "PVC",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVPI-003",
+    "category": "plumbing",
+    "sub_category": "pvc_pipe",
+    "name": "1\" Dia PVC Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "Dia",
+      "PVC",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVPI-004",
+    "category": "plumbing",
+    "sub_category": "pvc_pipe",
+    "name": "1.25\" Dia PVC Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "1.25\"",
+      "Dia",
+      "PVC",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVPI-005",
+    "category": "plumbing",
+    "sub_category": "pvc_pipe",
+    "name": "1.5\" Dia PVC Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "1.5\"",
+      "Dia",
+      "PVC",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVPI-006",
+    "category": "plumbing",
+    "sub_category": "pvc_pipe",
+    "name": "2\" Dia PVC Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "2\"",
+      "Dia",
+      "PVC",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVPI-007",
+    "category": "plumbing",
+    "sub_category": "pvc_pipe",
+    "name": "2.5\" Dia PVC Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "2.5\"",
+      "Dia",
+      "PVC",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVPI-008",
+    "category": "plumbing",
+    "sub_category": "pvc_pipe",
+    "name": "3\" Dia PVC Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "3\"",
+      "Dia",
+      "PVC",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVPI-009",
+    "category": "plumbing",
+    "sub_category": "pvc_pipe",
+    "name": "4\" Dia PVC Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "4\"",
+      "Dia",
+      "PVC",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-PVPI-010",
+    "category": "plumbing",
+    "sub_category": "pvc_pipe",
+    "name": "6\" Dia PVC Pipe",
+    "unit": "foot",
+    "pack_size": null,
+    "keywords": [
+      "6\"",
+      "Dia",
+      "PVC",
+      "Pipe"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-001",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Wash Basin - Pedestal",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Wash",
+      "Basin",
+      "Pedestal"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-002",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Wash Basin - Counter Top",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Wash",
+      "Basin",
+      "Counter",
+      "Top"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-003",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Tap - Pillar Cock",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Tap",
+      "Pillar",
+      "Cock"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-004",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Tap - Bib Cock",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Tap",
+      "Bib",
+      "Cock"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-005",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Kitchen Sink - Single Bowl",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Kitchen",
+      "Sink",
+      "Single",
+      "Bowl"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-006",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "One Piece Commode",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "One",
+      "Commode"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-007",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Two Piece Commode",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Two",
+      "Commode"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-008",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Wall Hung Commode",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Wall",
+      "Hung",
+      "Commode"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-009",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Asian Toilet Seat / Orissa Pan",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Asian",
+      "Toilet",
+      "Seat",
+      "Orissa",
+      "Pan"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-010",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Wall Hung Urinal",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Wall",
+      "Hung",
+      "Urinal"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-011",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Tap/Fitting - Basin Mixer",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Tap",
+      "Fitting",
+      "Basin",
+      "Mixer"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-012",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Tap/Fitting - Sink Mixer",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Tap",
+      "Fitting",
+      "Sink",
+      "Mixer"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-013",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Tap/Fitting - Single Lever Bath Set",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Tap",
+      "Fitting",
+      "Single",
+      "Lever",
+      "Bath",
+      "Set"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-014",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Tap/Fitting - Full Round Bath Set",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Tap",
+      "Fitting",
+      "Full",
+      "Round",
+      "Bath",
+      "Set"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-015",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Tap/Fitting - Quarter Round Bath Set",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Tap",
+      "Fitting",
+      "Quarter",
+      "Round",
+      "Bath",
+      "Set"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-016",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Tap/Fitting - Concealed Shower Set",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Tap",
+      "Fitting",
+      "Concealed",
+      "Shower",
+      "Set"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "PLB-SAFI-017",
+    "category": "plumbing",
+    "sub_category": "sanitary_fixtures",
+    "name": "Tap/Fitting - Muslim Shower",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Tap",
+      "Fitting",
+      "Muslim",
+      "Shower"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ROF-ROSH-001",
+    "category": "roofing",
+    "sub_category": "roofing_sheet",
+    "name": "Corrugated GI Roofing Sheet (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Corrugated",
+      "GI",
+      "Roofing",
+      "Sheet"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ROF-ROSH-002",
+    "category": "roofing",
+    "sub_category": "roofing_sheet",
+    "name": "Color Coated Roofing Sheet (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Color",
+      "Coated",
+      "Roofing",
+      "Sheet"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "ROF-TRUS-001",
+    "category": "roofing",
+    "sub_category": "truss",
+    "name": "Steel Roof Truss (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Steel",
+      "Roof",
+      "Truss"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "SCF-SCAF-001",
+    "category": "scaffolding_shuttering",
+    "sub_category": "scaffolding",
+    "name": "Scaffolding Pipe - MS (per Kg)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Scaffolding",
+      "Pipe",
+      "MS"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "SCF-SCAF-002",
+    "category": "scaffolding_shuttering",
+    "sub_category": "scaffolding",
+    "name": "Scaffolding Clamp - Swivel/Fixed (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Scaffolding",
+      "Clamp",
+      "Swivel",
+      "Fixed"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "SCF-SHUT-001",
+    "category": "scaffolding_shuttering",
+    "sub_category": "shuttering",
+    "name": "Shuttering Plywood 12mm (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Shuttering",
+      "Plywood",
+      "12mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "SCF-SHUT-002",
+    "category": "scaffolding_shuttering",
+    "sub_category": "shuttering",
+    "name": "Shuttering Prop/Jack (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Shuttering",
+      "Prop",
+      "Jack"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "SCF-SHUT-003",
+    "category": "scaffolding_shuttering",
+    "sub_category": "shuttering",
+    "name": "Tie Rod for Shuttering (per Piece)",
+    "unit": "piece",
+    "pack_size": null,
+    "keywords": [
+      "Tie",
+      "Rod",
+      "Shuttering"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-REBA-001",
+    "category": "steel",
+    "sub_category": "rebar",
+    "name": "3/8\" Dia Steel Deformed Bars Grade 40",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "3/8\"",
+      "Dia",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-REBA-002",
+    "category": "steel",
+    "sub_category": "rebar",
+    "name": "3/8\" Dia Steel Deformed Bars Grade 60",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "3/8\"",
+      "Dia",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-REBA-003",
+    "category": "steel",
+    "sub_category": "rebar",
+    "name": "1/2\" Dia Steel Deformed Bars Grade 40",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "Dia",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-REBA-004",
+    "category": "steel",
+    "sub_category": "rebar",
+    "name": "1/2\" Dia Steel Deformed Bars Grade 60",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "1/2\"",
+      "Dia",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-REBA-005",
+    "category": "steel",
+    "sub_category": "rebar",
+    "name": "5/8\" Dia Steel Deformed Bars Grade 40",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "5/8\"",
+      "Dia",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-REBA-006",
+    "category": "steel",
+    "sub_category": "rebar",
+    "name": "5/8\" Dia Steel Deformed Bars Grade 60",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "5/8\"",
+      "Dia",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-REBA-007",
+    "category": "steel",
+    "sub_category": "rebar",
+    "name": "3/4\" Dia Steel Deformed Bars Grade 40",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "Dia",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-REBA-008",
+    "category": "steel",
+    "sub_category": "rebar",
+    "name": "3/4\" Dia Steel Deformed Bars Grade 60",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "3/4\"",
+      "Dia",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-REBA-009",
+    "category": "steel",
+    "sub_category": "rebar",
+    "name": "1\" Dia Steel Deformed Bars Grade 40",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "Dia",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-REBA-010",
+    "category": "steel",
+    "sub_category": "rebar",
+    "name": "1\" Dia Steel Deformed Bars Grade 60",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "Dia",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-REBA-011",
+    "category": "steel",
+    "sub_category": "rebar",
+    "name": "1.25\" Dia Steel Deformed Bars Grade 40",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "1.25\"",
+      "Dia",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-REBA-012",
+    "category": "steel",
+    "sub_category": "rebar",
+    "name": "1.25\" Dia Steel Deformed Bars Grade 60",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "1.25\"",
+      "Dia",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-REBY-001",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 40 - Amreli Steels",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Amreli",
+      "Steels",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": "Amreli Steels"
+  },
+  {
+    "item_id": "STL-REBY-002",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 60 - Amreli Steels",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Amreli",
+      "Steels",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": "Amreli Steels"
+  },
+  {
+    "item_id": "STL-REBY-003",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 40 - Ittehad Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Ittehad",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": "Ittehad Steel"
+  },
+  {
+    "item_id": "STL-REBY-004",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 60 - Ittehad Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Ittehad",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": "Ittehad Steel"
+  },
+  {
+    "item_id": "STL-REBY-005",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 40 - Mughal Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Mughal",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": "Mughal Steel"
+  },
+  {
+    "item_id": "STL-REBY-006",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 60 - Mughal Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Mughal",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": "Mughal Steel"
+  },
+  {
+    "item_id": "STL-REBY-007",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 40 - FF Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "FF",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": "FF Steel"
+  },
+  {
+    "item_id": "STL-REBY-008",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 60 - FF Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "FF",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": "FF Steel"
+  },
+  {
+    "item_id": "STL-REBY-009",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 40 - Agha Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Agha",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": "Agha Steel"
+  },
+  {
+    "item_id": "STL-REBY-010",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 60 - Agha Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Agha",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": "Agha Steel"
+  },
+  {
+    "item_id": "STL-REBY-011",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 40 - AF Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "AF",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": "AF Steel"
+  },
+  {
+    "item_id": "STL-REBY-012",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 60 - AF Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "AF",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": "AF Steel"
+  },
+  {
+    "item_id": "STL-REBY-013",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 40 - Moiz Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Moiz",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": "Moiz Steel"
+  },
+  {
+    "item_id": "STL-REBY-014",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 60 - Moiz Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Moiz",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": "Moiz Steel"
+  },
+  {
+    "item_id": "STL-REBY-015",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 40 - Union Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Union",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": "Union Steel"
+  },
+  {
+    "item_id": "STL-REBY-016",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 60 - Union Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Union",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": "Union Steel"
+  },
+  {
+    "item_id": "STL-REBY-017",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 40 - Naveena Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Naveena",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": "Naveena Steel"
+  },
+  {
+    "item_id": "STL-REBY-018",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 60 - Naveena Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Naveena",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": "Naveena Steel"
+  },
+  {
+    "item_id": "STL-REBY-019",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 40 - Five Star Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Five",
+      "Star",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "40"
+    ],
+    "brand": "Five Star Steel"
+  },
+  {
+    "item_id": "STL-REBY-020",
+    "category": "steel",
+    "sub_category": "rebar_by_brand",
+    "name": "Steel Deformed Bars Grade 60 - Five Star Steel",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "Five",
+      "Star",
+      "Steel",
+      "Deformed",
+      "Bars",
+      "Grade",
+      "60"
+    ],
+    "brand": "Five Star Steel"
+  },
+  {
+    "item_id": "STL-STSE-001",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "1\"x1\"x1/8\" Angle Iron",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "1\"x1\"x1",
+      "8\"",
+      "Angle",
+      "Iron"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-002",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "1.5\"x1.5\"x3/16\" Angle Iron",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "1.5\"x1.5\"x3",
+      "16\"",
+      "Angle",
+      "Iron"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-003",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "2\"x2\"x1/4\" Angle Iron",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "2\"x2\"x1",
+      "4\"",
+      "Angle",
+      "Iron"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-004",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "4\" I-Beam",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "4\"",
+      "I-Beam"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-005",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "5\" I-Beam",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "5\"",
+      "I-Beam"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-006",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "6\" I-Beam",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "6\"",
+      "I-Beam"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-007",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "8\" I-Beam",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "8\"",
+      "I-Beam"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-008",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "6\" Girder (I-Section)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "6\"",
+      "Girder",
+      "I-Section"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-009",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "8\" Girder (I-Section)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "8\"",
+      "Girder",
+      "I-Section"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-010",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "10\" Girder (I-Section)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "10\"",
+      "Girder",
+      "I-Section"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-011",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "12\" Girder (I-Section)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "12\"",
+      "Girder",
+      "I-Section"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-012",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "4\" Channel Iron (C-Channel)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "4\"",
+      "Channel",
+      "Iron",
+      "C-Channel"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-013",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "6\" Channel Iron (C-Channel)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "6\"",
+      "Channel",
+      "Iron",
+      "C-Channel"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-014",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "8\" Channel Iron (C-Channel)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "8\"",
+      "Channel",
+      "Iron",
+      "C-Channel"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-015",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "1\" T-Iron",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "1\"",
+      "T-Iron"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-016",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "1.5\" T-Iron",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "1.5\"",
+      "T-Iron"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-017",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "2\" T-Iron",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "2\"",
+      "T-Iron"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-018",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "1\"x1\" Square/Rectangular Pipe (Hollow Section)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "1\"x1\"",
+      "Square",
+      "Rectangular",
+      "Pipe",
+      "Hollow",
+      "Section"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-019",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "2\"x1\" Square/Rectangular Pipe (Hollow Section)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "2\"x1\"",
+      "Square",
+      "Rectangular",
+      "Pipe",
+      "Hollow",
+      "Section"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-020",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "2\"x2\" Square/Rectangular Pipe (Hollow Section)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "2\"x2\"",
+      "Square",
+      "Rectangular",
+      "Pipe",
+      "Hollow",
+      "Section"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-021",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "3\"x3\" Square/Rectangular Pipe (Hollow Section)",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "3\"x3\"",
+      "Square",
+      "Rectangular",
+      "Pipe",
+      "Hollow",
+      "Section"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-022",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "1\"x1/4\" Flat Bar",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "1\"x1",
+      "4\"",
+      "Flat",
+      "Bar"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-023",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "2\"x1/4\" Flat Bar",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "2\"x1",
+      "4\"",
+      "Flat",
+      "Bar"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-024",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "3\"x3/8\" Flat Bar",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "3\"x3",
+      "8\"",
+      "Flat",
+      "Bar"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-025",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "MS Plate/Sheet 3mm",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "MS",
+      "Plate",
+      "Sheet",
+      "3mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-026",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "MS Plate/Sheet 5mm",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "MS",
+      "Plate",
+      "Sheet",
+      "5mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-027",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "MS Plate/Sheet 6mm",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "MS",
+      "Plate",
+      "Sheet",
+      "6mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-028",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "MS Plate/Sheet 10mm",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "MS",
+      "Plate",
+      "Sheet",
+      "10mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "STL-STSE-029",
+    "category": "steel",
+    "sub_category": "structural_sections",
+    "name": "MS Plate/Sheet 12mm",
+    "unit": "kg",
+    "pack_size": null,
+    "keywords": [
+      "MS",
+      "Plate",
+      "Sheet",
+      "12mm"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "WTP-CHEM-001",
+    "category": "waterproofing_insulation",
+    "sub_category": "chemical",
+    "name": "Waterproofing Chemical - Liquid (per Liter)",
+    "unit": "liter",
+    "pack_size": null,
+    "keywords": [
+      "Waterproofing",
+      "Chemical",
+      "Liquid"
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "WTP-INSH-001",
+    "category": "waterproofing_insulation",
+    "sub_category": "insulation_sheet",
+    "name": "Thermopore Sheet 1\" (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Thermopore",
+      "Sheet",
+      "1\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "WTP-INSH-002",
+    "category": "waterproofing_insulation",
+    "sub_category": "insulation_sheet",
+    "name": "Thermopore Sheet 2\" (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Thermopore",
+      "Sheet",
+      "2\""
+    ],
+    "brand": null
+  },
+  {
+    "item_id": "WTP-MEMB-001",
+    "category": "waterproofing_insulation",
+    "sub_category": "membrane",
+    "name": "Waterproofing Membrane - Torch Applied (per Sqft)",
+    "unit": "sqft",
+    "pack_size": null,
+    "keywords": [
+      "Waterproofing",
+      "Membrane",
+      "Torch",
+      "Applied"
+    ],
+    "brand": null
+  }
+]
